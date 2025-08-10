@@ -1,0 +1,13 @@
+/* Write your CSS here */
+.not-found-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff33;
+  height: 100vh;
+}
+.heading {
+  color: #ffffff;
+  font-size: 40px;
+  align-self: center;
+}
